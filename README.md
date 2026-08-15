@@ -1,3 +1,5 @@
+
+
 # 使用 Clawbot 管理 Git 项目
 
 本指南介绍如何使用 Clawbot 高效管理项目代码并与 GitHub 集成。
@@ -227,6 +229,7 @@ gh issue create --title "需要添加测试用例" --body "详细描述..."
 - [Clawbot 文档](https://docs.clawd.bot)
 - [GitHub 官方文档](https://docs.github.com)
 - [Git 参考手册](https://git-scm.com/doc)
+- [功能说明](FEATURES.md)
 
 ---
 
